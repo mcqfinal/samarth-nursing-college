@@ -422,16 +422,16 @@
     "category": "Main",
     "path": "/cne-updates",
     "hero": {
-      "badgeEn": "✨ UPCOMING CNE PROGRAMME ✨",
-      "badgeMr": "✨ आगामी सी.एन.ई. कार्यक्रम ✨",
+      "badgeEn": "UPCOMING CNE PROGRAMME",
+      "badgeMr": "आगामी सी.एन.ई. कार्यक्रम",
       "titleEn": "CNE SCHEDULE",
       "titleMr": "सी.एन.ई. वेळापत्रक",
       "descEn": "Continuing Nursing Education (CNE) Workshops & Professional Development Programmes organized by Samarth College of Nursing, Sangamner.",
       "descMr": "समर्थ कॉलेज ऑफ नर्सिंग, संगमनेर आयोजित निरंतर नर्सिंग शिक्षण (CNE) कार्यशाळा आणि व्यावसायिक विकास कार्यक्रम."
     },
     "cneDetails": {
-      "organizerEn": "Organized by Swami Samarth + Om Gagangiri Foundation Sangamner",
-      "organizerMr": "स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन, संगमनेर द्वारा आयोजित",
+      "organizerEn": "Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner",
+      "organizerMr": "स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित",
       "statusTitleEn": "COMING SOON...",
       "statusTitleMr": "लवकरच येत आहे...",
       "statusSubtitleEn": "*Stay Tuned for Updates!*",

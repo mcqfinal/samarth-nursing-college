@@ -107,7 +107,7 @@ export default function Footer() {
         {/* Footer Bottom Bar */}
         <div className="footer-bottom-bar">
           <div className="copyright-text">
-            &copy; {new Date().getFullYear()} {t('copyright')}
+            &copy; {new Date().getFullYear()} {t('copyright')} &bull; {t('organizerLine')}
           </div>
           <div className="footer-legal-links">
             <Link href="/privacy-policy">{t('privacyPolicy')}</Link>

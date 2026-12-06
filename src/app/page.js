@@ -395,8 +395,8 @@ export default function HomePage() {
               </h2>
               <p className="admission-card-sub-lg">
                 {isMarathi
-                  ? 'स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन संचालित • महाराष्ट्र शासन, MSBNPE व MSBTE मुंबई संलग्नित'
-                  : 'Run by Swami Samarth + Om Gagangiri Foundation • Affiliated to MSBNPE & MSBTE Mumbai'}
+                  ? 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित • महाराष्ट्र शासन, MSBNPE व MSBTE मुंबई संलग्नित'
+                  : 'Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner • Affiliated to MSBNPE & MSBTE Mumbai'}
               </p>
             </div>
 

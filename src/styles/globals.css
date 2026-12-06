@@ -319,6 +319,52 @@ ul, ol {
 }
 
 
+/* SECTION 1B: Trust Organizer Bar (All Public Pages) */
+.trust-organizer-bar {
+  background: linear-gradient(90deg, #fffdf5 0%, #fef3c7 50%, #fffdf5 100%);
+  border-bottom: 1.5px solid #fde68a;
+  color: #0d3b66;
+  padding: 0.42rem 1rem;
+  text-align: center;
+  position: relative;
+  z-index: 1001;
+}
+
+.trust-organizer-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.25px;
+  line-height: 1.35;
+}
+
+.trust-organizer-inner i {
+  color: #b45309;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .trust-organizer-bar {
+    padding: 0.36rem 0.75rem;
+  }
+
+  .trust-organizer-inner {
+    font-size: 0.73rem;
+    gap: 0.38rem;
+    letter-spacing: 0.1px;
+  }
+
+  .trust-organizer-inner i {
+    font-size: 0.78rem;
+  }
+}
+
 /* SECTION 2: Main Navbar & Crest Branding */
 .main-navbar {
   position: sticky;

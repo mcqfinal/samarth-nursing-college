@@ -11,8 +11,8 @@ export default function CneUpdatesPage() {
   const { content: cmsData } = usePageContent('cne-updates');
 
   const heroBadge = isMr
-    ? (cmsData?.hero?.badgeMr || '✨ आगामी सी.एन.ई. कार्यक्रम ✨')
-    : (cmsData?.hero?.badgeEn || '✨ UPCOMING CNE PROGRAMME ✨');
+    ? (cmsData?.hero?.badgeMr || 'आगामी सी.एन.ई. कार्यक्रम')
+    : (cmsData?.hero?.badgeEn || 'UPCOMING CNE PROGRAMME');
 
   const heroTitle = isMr
     ? (cmsData?.hero?.titleMr || 'सी.एन.ई. वेळापत्रक')
@@ -23,8 +23,8 @@ export default function CneUpdatesPage() {
     : (cmsData?.hero?.descEn || 'Continuing Nursing Education (CNE) Workshops & Professional Development Programmes organized by Samarth College of Nursing, Sangamner.');
 
   const organizerText = isMr
-    ? (cmsData?.cneDetails?.organizerMr || 'स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन, संगमनेर द्वारा आयोजित')
-    : (cmsData?.cneDetails?.organizerEn || 'Organized by Swami Samarth + Om Gagangiri Foundation Sangamner');
+    ? (cmsData?.cneDetails?.organizerMr || 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित')
+    : (cmsData?.cneDetails?.organizerEn || 'Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner');
 
   const statusTitle = isMr
     ? (cmsData?.cneDetails?.statusTitleMr || 'COMING SOON...')
@@ -85,7 +85,7 @@ export default function CneUpdatesPage() {
             marginBottom: '14px',
             letterSpacing: '0.06em',
           }}>
-            <i className="fas fa-sparkles"></i> {heroBadge}
+            <i className="fas fa-award"></i> {heroBadge.replace(/✨/g, '').trim()}
           </div>
 
           {/* Main Hero Title */}
@@ -131,7 +131,7 @@ export default function CneUpdatesPage() {
               letterSpacing: '0.05em',
               marginBottom: '16px',
             }}>
-              {heroBadge}
+              {heroBadge.replace(/✨/g, '').trim()}
             </div>
 
             {/* Title */}
@@ -186,9 +186,10 @@ export default function CneUpdatesPage() {
                 justifyContent: 'center',
                 margin: '0 auto 16px',
                 fontSize: '1.75rem',
+                color: '#d97706',
                 boxShadow: '0 4px 12px rgba(245, 158, 11, 0.15)',
               }}>
-                🔔
+                <i className="fas fa-bell"></i>
               </div>
 
               <h3 style={{
@@ -199,7 +200,8 @@ export default function CneUpdatesPage() {
                 letterSpacing: '0.5px',
                 fontFamily: "'Playfair Display', serif",
               }}>
-                🔔 {statusTitle}
+                <i className="fas fa-bell" style={{ color: '#f59e0b', marginRight: '10px', fontSize: '1.8rem' }}></i>
+                {statusTitle}
               </h3>
 
               <div style={{
@@ -329,7 +331,7 @@ export default function CneUpdatesPage() {
               )}
 
               <a
-                href="https://wa.me/919689486570?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%20Upcoming%20CNE%20Programme%20organized%20by%20Swami%20Samarth%20V%20Om%20Gagangiri%20Foundation."
+                href="https://wa.me/919689486570?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%20Upcoming%20CNE%20Programme%20Organized%20By%20Swami%20Samarth%20%26%20Om%20Gagangiri%20Foundation%20Khambe%20Sangamner."
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

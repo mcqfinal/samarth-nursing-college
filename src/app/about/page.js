@@ -86,7 +86,7 @@ export default function AboutPage() {
                   {isMr ? 'संस्थेचे अधिकृत नाव' : 'Official Trust Name'}
                 </h3>
                 <p style={{ margin: 0, fontSize: '1.25rem', fontWeight: '700', color: '#1e293b' }}>
-                  {isMr ? 'स्वामी समर्थ फाउंडेशन' : 'Swami Samarth Foundation'}
+                  {isMr ? 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर' : 'Swami Samarth & Om Gagangiri Foundation Khambe, Sangamner'}
                 </p>
               </div>
             </div>

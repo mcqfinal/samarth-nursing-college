@@ -31,8 +31,8 @@ export default function ManagementPage() {
           </h1>
           <p style={{ color: '#cbd5e1', fontSize: '1rem', margin: 0 }}>
             {isMr
-              ? 'स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन संचालित — समर्थ कॉलेज ऑफ नर्सिंग, संगमनेर'
-              : 'Run by Swami Samarth + Om Gagangiri Foundation — Samarth College of Nursing'}
+              ? 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित — समर्थ कॉलेज ऑफ नर्सिंग'
+              : 'Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner — Samarth College of Nursing'}
           </p>
         </div>
       </section>
@@ -54,8 +54,8 @@ export default function ManagementPage() {
               </h2>
               <p style={{ color: '#1a9988', fontWeight: '600', fontSize: '1.15rem' }}>
                 {isMr
-                  ? 'स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन संचालित — समर्थ कॉलेज ऑफ नर्सिंग, संगमनेर'
-                  : 'Run by Swami Samarth + Om Gagangiri Foundation — Samarth College of Nursing'}
+                  ? 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित — समर्थ कॉलेज ऑफ नर्सिंग'
+                  : 'Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner — Samarth College of Nursing'}
               </p>
             </div>
 
@@ -129,7 +129,7 @@ export default function ManagementPage() {
                   <div style={{ marginTop: '30px', paddingTop: '20px', borderTop: '1px solid #e2e8f0' }}>
                     <strong style={{ fontSize: '1.2rem', color: '#0d3b66' }}>– व्यवस्थापन मंडळ</strong>
                     <p style={{ margin: '4px 0 0', color: '#64748b' }}>
-                      स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन / समर्थ कॉलेज ऑफ नर्सिंग, संगमनेर
+                      स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर / समर्थ कॉलेज ऑफ नर्सिंग
                     </p>
                   </div>
                 </div>
@@ -195,7 +195,7 @@ export default function ManagementPage() {
                   <div style={{ marginTop: '30px', paddingTop: '20px', borderTop: '1px solid #e2e8f0' }}>
                     <strong style={{ fontSize: '1.2rem', color: '#0d3b66' }}>– Board of Management</strong>
                     <p style={{ margin: '4px 0 0', color: '#64748b' }}>
-                      Swami Samarth + Om Gagangiri Foundation / Samarth College of Nursing, Sangamner
+                      Swami Samarth &amp; Om Gagangiri Foundation Khambe, Sangamner / Samarth College of Nursing
                     </p>
                   </div>
                 </div>

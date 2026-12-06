@@ -23,7 +23,8 @@ export const translations = {
     collegeName: 'SAMARTH COLLEGE',
     collegeCity: 'SANGAMNER',
     collegeTagline: 'Quality Education | Bright Future',
-    trustName: 'Swami Samarth + Om Gagangiri Foundation',
+    organizerLine: 'Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner',
+    trustName: 'Swami Samarth & Om Gagangiri Foundation Khambe, Sangamner',
 
     // Nav Menu
     navHome: 'Home',
@@ -154,7 +155,7 @@ export const translations = {
 
     // Footer
     footerDesc:
-      'Run by Swami Samarth + Om Gagangiri Foundation, committed to delivering excellence in nursing, paramedical education, skill training, and community healthcare.',
+      'Organized By Swami Samarth & Om Gagangiri Foundation Khambe Sangamner. Committed to delivering excellence in nursing, paramedical education, skill training, and community healthcare.',
     footerAffiliation: 'Affiliated to State Government, MSBNPE & MSBTE Mumbai',
     quickLinks: 'Quick Links',
     followUs: 'Follow Us',
@@ -176,7 +177,8 @@ export const translations = {
     collegeName: 'समर्थ कॉलेज ऑफ नर्सिंग',
     collegeCity: 'संगमनेर, अहिल्यानगर',
     collegeTagline: 'गुणवत्तापूर्ण शिक्षण | उज्ज्वल भविष्य',
-    trustName: 'स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन',
+    organizerLine: 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित',
+    trustName: 'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर',
 
     // Nav Menu
     navHome: 'मुख्यपृष्ठ',
@@ -307,7 +309,7 @@ export const translations = {
 
     // Footer
     footerDesc:
-      'स्वामी समर्थ + ॐ गगनगिरी फाउंडेशन संचालित, नर्सिंग व पॅरामेडिकल शिक्षणातील विश्वासार्ह नाव. गुणवत्ता, शिस्त आणि रुग्णसेवेचे परिपूर्ण संस्कार.',
+      'स्वामी समर्थ आणि ॐ गगनगिरी फाउंडेशन, खांबे, संगमनेर द्वारा आयोजित व संचालित, नर्सिंग व पॅरामेडिकल शिक्षणातील विश्वासार्ह नाव. गुणवत्ता, शिस्त आणि रुग्णसेवेचे परिपूर्ण संस्कार.',
     footerAffiliation: 'महाराष्ट्र शासन, MSBNPE व MSBTE मुंबई संलग्नित',
     quickLinks: 'महत्त्वाच्या लिंक्स',
     followUs: 'सोशल मीडियावर जुडा',

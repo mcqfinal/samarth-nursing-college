@@ -188,6 +188,14 @@ export default function Navbar() {
         </div>
       </div>
 
+      {/* 1B. ORGANIZER IDENTITY BAR (VISIBLE ON ALL PAGES) */}
+      <div className="trust-organizer-bar">
+        <div className="trust-organizer-inner">
+          <i className="fas fa-university" aria-hidden="true"></i>
+          <span>{t('organizerLine')}</span>
+        </div>
+      </div>
+
       {/* 2. MAIN NAVBAR & BRANDING */}
       <header className={`main-navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
         <div className="container header-content">
